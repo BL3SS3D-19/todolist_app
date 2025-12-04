@@ -1,0 +1,26 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`Genera un snapshot del componente TodoList 1`] = `
+<DocumentFragment>
+  <ul>
+    <li
+      class=""
+      style="cursor: pointer; text-decoration: none;"
+    >
+      Tarea 1
+      <button
+        aria-label="Eliminar tarea"
+      />
+    </li>
+    <li
+      class="completed"
+      style="cursor: pointer; text-decoration: line-through;"
+    >
+      Tarea 2
+      <button
+        aria-label="Eliminar tarea"
+      />
+    </li>
+  </ul>
+</DocumentFragment>
+`;
